@@ -1,10 +1,13 @@
-let ename="madam"
-
-let reversed = "";
-
-for (let i = ename.length - 1; i >= 0; i--) 
+function reverses(temp)
 {
-  reversed += ename[i];
+  
+  let reversed = "";
+
+for (let i = temp.length - 1; i >= 0; i--) 
+{
+  reversed += temp[i];
 }
 
-console.log("The given string is palindrome"+reversed);
+console.log("The reverse string is "+reversed);
+}
+reverses("testleaf")
